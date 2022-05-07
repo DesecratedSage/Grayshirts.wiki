@@ -20,6 +20,10 @@
 > 1 Part Wizz Fizz, 1 Part Gray Bull
 > 'Straight from the Donka Candy Factory.'
 > Makes players feel weightless, extremely prone to giggling and burping mid-speech, and after metabolized, will make voice squeaky.
+- Make specific glass sizes
+- - Highball and Lowball
+- - Champagne Flute, Snifter, Flagon, M U G.
+- - 
 2. **Make a Fashion Overhaul**
 Just resprite all of the clothes and armor, and make the worn sprites match
 
