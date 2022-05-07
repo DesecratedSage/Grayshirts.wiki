@@ -37,5 +37,5 @@ Are you afraid of ghosts? You better not be - Seems like the station's brimming 
 11. **Make a Chemistry System Overhaul**
 Make Table salt not be shit to make and other shit
 12. **Make Quark-Station**
-13. Remove abductors, They're r*&#$%d
+
 these are in no particular order and with no ulterior motive until specified
