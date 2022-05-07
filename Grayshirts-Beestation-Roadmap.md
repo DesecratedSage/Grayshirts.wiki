@@ -9,7 +9,7 @@
 > Gives players a temporary understanding of Moffic, Apid, or Slime, and locks them to only speak that language.
 - Make Causality Stabilizer Cocktail
 >'Never has Engineering's incompetence tasted so good.'
-> 1 Part Toxins Special, 1 Part Thirteen Loko, 1 Part Bluespace Dust, The Chief Engineer's Tears - Optional
+> 1 Part Toxins Special, 1 Part Thirteen Loko, 1 Part Bluespace Dust, The Chief Engineer's Tears - Optional.
 > When Mixed, Makes the noise of an emitter going off, much like the sound of a Taser being fired when the Quad or Quint sec are mixed.
 > Induces Hallucinations similar to that of when the Supermatter delaminates, Unless you're an Engineer, in which it reduces jittering and stun times.
 - Make Donkaccino Cocktail
